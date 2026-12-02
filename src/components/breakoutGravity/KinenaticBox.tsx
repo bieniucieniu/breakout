@@ -20,7 +20,6 @@ export const KinematicBox = ({
   }));
 
   return (
-    // @ts-expect-error
     <mesh ref={ref} position={position}>
       <boxGeometry args={args} />
       <meshStandardMaterial color={color || "white"} />
